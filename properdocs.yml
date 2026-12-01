@@ -124,6 +124,20 @@ plugins:
       - "Free"
       - "Non-commercial"
       - "Other"
+  blog:
+    blog_dir: advisories
+    post_date_format: yyyy-MM-dd
+    categories: true
+    categories_allowed:
+      - CVE
+      - Mitigation
+      - Announcement
+  rss:
+    match_path: "advisories/posts/.*"
+    use_material_blog: true
+    date_from_meta:
+      as_creation: date
+      as_update: update
   search: {}
   section-index: {}
   literate-nav:
@@ -430,6 +444,7 @@ validation:
 # nav: moved to docs/NAV.md
 
 not_in_nav: |
+  /advisories/posts/*.md
   # Accounts
   /accounts/how-to-access-mahti-large-partition.md
 
