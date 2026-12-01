@@ -25,3 +25,5 @@
 - [Training material](support/training-material/index.md)
 - [Contact](support/contact.md)
 - [What's new](support/whats-new.md)
+
+- [Security Advisories](advisories/index.md)
